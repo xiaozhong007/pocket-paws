@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiaozhong007.github.io/pocket-paws/sitemap.xml
